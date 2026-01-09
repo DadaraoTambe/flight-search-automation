@@ -1,0 +1,8 @@
+from,to,departure_date,stops,min_price,max_price
+Hyderabad,New Delhi,2026-02-15,1,4000,8000
+Pune,Bengaluru,2026-02-18,2,3500,9000
+Mumbai,Chennai,2026-02-20,1,4500,8500
+Delhi,Goa,2026-02-22,1,4000,10000
+Bengaluru,Hyderabad,2026-02-25,2,3000,7000
+Chennai,Mumbai,2026-02-27,1,4200,8800
+Kolkata,Pune,2026-03-01,2,5000,11000

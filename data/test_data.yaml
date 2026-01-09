@@ -1,0 +1,49 @@
+test_cases:
+  - from: Hyderabad
+    to: Delhi
+    departure_date: 2026-02-15
+    stops: 1
+    min_price: 4000
+    max_price: 8000
+
+  - from: Pune
+    to: Bangalore
+    departure_date: 2026-02-18
+    stops: 2
+    min_price: 3500
+    max_price: 9000
+
+  - from: Mumbai
+    to: Chennai
+    departure_date: 2026-02-20
+    stops: 1
+    min_price: 4500
+    max_price: 8500
+
+  - from: Delhi
+    to: Goa
+    departure_date: 2026-02-22
+    stops: 1
+    min_price: 4000
+    max_price: 10000
+
+  - from: Bangalore
+    to: Hyderabad
+    departure_date: 2026-02-25
+    stops: 2
+    min_price: 3000
+    max_price: 7000
+
+  - from: Chennai
+    to: Mumbai
+    departure_date: 2026-02-27
+    stops: 1
+    min_price: 4200
+    max_price: 8800
+
+  - from: Kolkata
+    to: Pune
+    departure_date: 2026-03-01
+    stops: 2
+    min_price: 5000
+    max_price: 11000

@@ -1,0 +1,17 @@
+[
+  {
+    "from": "Hyderabad",
+    "to": "New Delhi",
+    "date": "2026-02-15"
+  },
+  {
+    "from": "Pune",
+    "to": "Bengaluru",
+    "date": "2026-02-18"
+  },
+  {
+    "from": "Mumbai",
+    "to": "Chennai",
+    "date": "2026-02-20"
+  }
+]
